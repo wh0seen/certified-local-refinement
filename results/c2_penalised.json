@@ -1,0 +1,38 @@
+[
+  {
+    "lam": 0.1,
+    "eps_C": 0.9086640508529031,
+    "eps_on_R": 0.5853925965259208,
+    "residual_offR": 0.5514190976724294,
+    "boxes_changed_offR": 32,
+    "boxes_worse_offR": 18,
+    "queries": 16467
+  },
+  {
+    "lam": 1.0,
+    "eps_C": 0.8214208076773906,
+    "eps_on_R": 0.6707767908974275,
+    "residual_offR": 0.3883559277291173,
+    "boxes_changed_offR": 32,
+    "boxes_worse_offR": 15,
+    "queries": 16416
+  },
+  {
+    "lam": 10.0,
+    "eps_C": 0.783814608231153,
+    "eps_on_R": 0.7317744358930653,
+    "residual_offR": 0.14760727075438496,
+    "boxes_changed_offR": 32,
+    "boxes_worse_offR": 19,
+    "queries": 15676
+  },
+  {
+    "lam": 100.0,
+    "eps_C": 0.8646527211256163,
+    "eps_on_R": 0.8646527211256163,
+    "residual_offR": 0.059414648867777586,
+    "boxes_changed_offR": 32,
+    "boxes_worse_offR": 14,
+    "queries": 14993
+  }
+]

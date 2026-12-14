@@ -1,0 +1,14 @@
+{
+  "worst_box": [
+    -2.5,
+    -2.5
+  ],
+  "eps_B_before": 0.8216227805407421,
+  "eps_B_after": 0.8117962735203861,
+  "eps_C_before": 0.8216227805407421,
+  "eps_C_after": 0.8117962735203861,
+  "queries": 166,
+  "seconds": 2.3,
+  "split_cap": 3000,
+  "bisection_steps": 12
+}

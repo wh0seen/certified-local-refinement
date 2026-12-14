@@ -1,0 +1,7 @@
+{
+  "train_seconds": 30.0,
+  "cert_seconds": 1276.0,
+  "cert_queries": 22788,
+  "eps_C": 0.3949,
+  "n_boxes": 36
+}

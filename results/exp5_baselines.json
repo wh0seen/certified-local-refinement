@@ -1,0 +1,33 @@
+{
+  "global": {
+    "eps_C": 0.9585313767258719,
+    "eps_R_touched": 0.6039466512735249,
+    "recert_boxes": 36,
+    "recert_solves": 16333,
+    "worse_off_R": 15,
+    "max_increase_off_R": 0.18441242579899875,
+    "loc_residual_offR_sampled": 0.5628015347539925
+  },
+  "lastlayer": {
+    "eps_C": 0.8358035388575884,
+    "eps_R_touched": 0.8228731729929915,
+    "recert_boxes": 36,
+    "recert_solves": 14194,
+    "worse_off_R": 24,
+    "max_increase_off_R": 0.061684587930715296,
+    "loc_residual_offR_sampled": 0.0835988498779141
+  },
+  "base": {
+    "eps_C": 0.8216227805407421
+  },
+  "local_refine": {
+    "eps_C": 0.774,
+    "eps_R_touched": 0.774,
+    "recert_boxes": 4,
+    "recert_solves": 1893,
+    "worse_off_R": 0,
+    "max_increase_off_R": 0.0,
+    "loc_residual_offR_sampled": 0.0,
+    "note": "Exp 1 (base frozen, adapter local)"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 0,
+    "sampled": 0.28523825141150994,
+    "eps_C": 0.7741189509268731,
+    "eps_on_R": 0.3930507421329601,
+    "solves": 1889,
+    "rounds": 13,
+    "converged": true,
+    "seconds": 1698.3
+  },
+  {
+    "seed": 10,
+    "sampled": 0.28279026529027185,
+    "eps_C": 0.7741189509268731,
+    "eps_on_R": 0.3930507421329601,
+    "solves": 2310,
+    "rounds": 14,
+    "converged": true,
+    "seconds": 1714.8
+  },
+  {
+    "seed": 20,
+    "sampled": 0.28279026529027185,
+    "eps_C": 0.7741189509268731,
+    "eps_on_R": 0.3930507421329601,
+    "solves": 2326,
+    "rounds": 13,
+    "converged": true,
+    "seconds": 1981.7
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "system": "VanDerPolOscillator",
+  "dim": 2,
+  "reach": 1.0,
+  "n_constraints": 12,
+  "solves": 13,
+  "converged": true,
+  "seconds": 420.2,
+  "seconds_per_solve": 32.3
+}

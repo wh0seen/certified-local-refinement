@@ -1,0 +1,26 @@
+[
+  {
+    "n_features": 12,
+    "added": 0,
+    "reach": 1.0,
+    "seconds": 5.2
+  },
+  {
+    "n_features": 512,
+    "added": 500,
+    "reach": 1.0,
+    "seconds": 15.7
+  },
+  {
+    "n_features": 5012,
+    "added": 5000,
+    "reach": 1.0,
+    "seconds": 115.4
+  },
+  {
+    "n_features": 50012,
+    "added": 50000,
+    "reach": 1.0,
+    "seconds": 1483.4
+  }
+]

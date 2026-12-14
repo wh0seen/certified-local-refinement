@@ -1,0 +1,9 @@
+{
+  "construction_sec": 1568.6925992965698,
+  "cpu_sec": 1721.421716441,
+  "threads": 1,
+  "corr_err": 0.2852382514114602,
+  "rounds": 13,
+  "converged": true,
+  "max_gap_to_stored_Nprime": 5.559792981557621e-08
+}

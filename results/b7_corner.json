@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 0,
+    "eps_corner": 0.31613859433590086,
+    "solves": 388,
+    "seconds": 11.5
+  },
+  {
+    "seed": 10,
+    "eps_corner": 0.28573562964360893,
+    "solves": 834,
+    "seconds": 28.2
+  },
+  {
+    "seed": 20,
+    "eps_corner": 0.28573562964360893,
+    "solves": 822,
+    "seconds": 29.1
+  }
+]

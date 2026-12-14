@@ -1,0 +1,11 @@
+{
+  "box": [
+    -2.5,
+    -2.5
+  ],
+  "n_off_boxes": 2,
+  "sup_residual": 0.0,
+  "solves": 8,
+  "seconds": 38.3,
+  "tol": 1e-09
+}

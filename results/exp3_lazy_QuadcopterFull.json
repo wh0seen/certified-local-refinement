@@ -1,0 +1,10 @@
+{
+  "system": "QuadcopterFull",
+  "dim": 7,
+  "reach": 1.0,
+  "n_constraints": 19,
+  "solves": 20,
+  "converged": true,
+  "seconds": 3734.4,
+  "seconds_per_solve": 186.7
+}

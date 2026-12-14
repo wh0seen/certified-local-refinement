@@ -1,0 +1,58 @@
+{
+  "system": "QuadcopterFull",
+  "dim": 7,
+  "R": [
+    [
+      -1.0,
+      -1.0,
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "regions": 661,
+  "n_off_boxes": 7,
+  "rows": [
+    {
+      "q": 1,
+      "boxes": 7,
+      "reach_ibp": 0.0,
+      "reach_crown": 0.0
+    },
+    {
+      "q": 4,
+      "boxes": 28,
+      "reach_ibp": 0.0,
+      "reach_crown": 0.0
+    },
+    {
+      "q": 8,
+      "boxes": 56,
+      "reach_ibp": 0.0,
+      "reach_crown": 0.0
+    },
+    {
+      "q": 16,
+      "boxes": 112,
+      "reach_ibp": 0.0,
+      "reach_crown": 0.0
+    },
+    {
+      "q": 32,
+      "boxes": 224,
+      "reach_ibp": 0.0,
+      "reach_crown": 0.0
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "box": [
+      -2.5,
+      -2.5
+    ],
+    "base_sampled": 0.7663417200196463,
+    "constrained_sampled": 0.2910426759508553,
+    "warm_unconstrained": 0.27756213451271705,
+    "price_of_locality": 0.01348054143813826,
+    "converged": true,
+    "rounds": 13,
+    "seconds": 1573.3
+  },
+  {
+    "box": [
+      -2.5,
+      2.5
+    ],
+    "base_sampled": 0.7137150971175537,
+    "constrained_sampled": 0.2786892197433062,
+    "warm_unconstrained": 0.24221921571261973,
+    "price_of_locality": 0.036470004030686454,
+    "converged": true,
+    "rounds": 15,
+    "seconds": 1408.9
+  },
+  {
+    "box": [
+      2.5,
+      -2.5
+    ],
+    "base_sampled": 0.6520335612143562,
+    "constrained_sampled": 0.3196371871530559,
+    "warm_unconstrained": 0.3196371871530559,
+    "price_of_locality": 0.0,
+    "converged": true,
+    "rounds": 16,
+    "seconds": 1722.3
+  },
+  {
+    "box": [
+      2.5,
+      2.5
+    ],
+    "base_sampled": 0.4055070855830287,
+    "constrained_sampled": 0.1669455058343985,
+    "warm_unconstrained": 0.17224805657955855,
+    "price_of_locality": -0.005302550745160062,
+    "converged": true,
+    "rounds": 18,
+    "seconds": 2112.1
+  },
+  {
+    "box": [
+      -2.5,
+      -0.5
+    ],
+    "base_sampled": 0.4121986969046052,
+    "constrained_sampled": 0.4121986969046052,
+    "warm_unconstrained": 0.4121986969046052,
+    "price_of_locality": 0.0,
+    "converged": true,
+    "rounds": 15,
+    "seconds": 1720.1
+  }
+]

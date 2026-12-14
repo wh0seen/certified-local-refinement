@@ -1,0 +1,21 @@
+{
+  "box": [
+    -0.5,
+    -1.5
+  ],
+  "eps_before": 0.315089076043619,
+  "eps_after": 0.315089076043619,
+  "eps_C_before": 0.8216227805407421,
+  "eps_C_after": 0.8216227805407421,
+  "base_sampled": 0.3130391875918199,
+  "constrained_sampled": 0.3130391875918199,
+  "unconstrained_cB": 0.1905824409863366,
+  "price": 0.12245674660548334,
+  "correctable_fraction": 1.0,
+  "n_features": 16,
+  "rounds": 17,
+  "converged": true,
+  "footprint": 9,
+  "queries": 3408,
+  "seconds": 1898.0
+}

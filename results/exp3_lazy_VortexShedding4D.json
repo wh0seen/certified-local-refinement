@@ -1,0 +1,10 @@
+{
+  "system": "VortexShedding4D",
+  "dim": 4,
+  "reach": 1.0,
+  "n_constraints": 14,
+  "solves": 15,
+  "converged": true,
+  "seconds": 1432.5,
+  "seconds_per_solve": 95.5
+}

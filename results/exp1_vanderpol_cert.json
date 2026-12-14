@@ -1,0 +1,21 @@
+{
+  "n_div": [
+    6,
+    6
+  ],
+  "n_boxes": 36,
+  "eps_C_base": 0.8216227805407421,
+  "worst_center": [
+    -2.5,
+    -2.5
+  ],
+  "eps_C_footprint": 0.7741189509268731,
+  "n_touched": 4,
+  "base_solves": 15767,
+  "base_time": 281.2033836841583,
+  "footprint_solves": 1893,
+  "footprint_time": 62.39789414405823,
+  "full_recert_solves": 16109,
+  "full_recert_time": 530.0113384723663,
+  "eps_C_full": 0.7741189509268731
+}

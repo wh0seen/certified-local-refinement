@@ -1,0 +1,12 @@
+{
+  "box": [
+    -2.5,
+    -2.5
+  ],
+  "eps_B": 0.28793719479756075,
+  "queries": 632,
+  "seconds": 23.4,
+  "full_footprint_boxes": 4,
+  "full_footprint_queries": 2120,
+  "eps_B_full": 0.2879371706813465
+}

@@ -1,0 +1,50 @@
+{
+  "system": "VortexShedding3D",
+  "dim": 3,
+  "R": [
+    [
+      -2.0,
+      -2.0,
+      -2.0
+    ],
+    [
+      -1.0,
+      -1.0,
+      -1.0
+    ]
+  ],
+  "regions": 1157,
+  "n_off_boxes": 3,
+  "rows": [
+    {
+      "q": 1,
+      "boxes": 3,
+      "reach_ibp": 0.0,
+      "reach_crown": 0.0
+    },
+    {
+      "q": 4,
+      "boxes": 12,
+      "reach_ibp": 0.0,
+      "reach_crown": 0.0
+    },
+    {
+      "q": 8,
+      "boxes": 24,
+      "reach_ibp": 0.0,
+      "reach_crown": 0.002
+    },
+    {
+      "q": 16,
+      "boxes": 48,
+      "reach_ibp": 0.0,
+      "reach_crown": 0.004
+    },
+    {
+      "q": 32,
+      "boxes": 96,
+      "reach_ibp": 0.0,
+      "reach_crown": 0.012
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "width": 16,
+    "relus": 32,
+    "mean_binaries": 24.0,
+    "train_seconds": 31.1,
+    "n_boxes": 36,
+    "eps_C": 1.6566799013408198,
+    "cert_queries": 7975,
+    "cert_seconds": 93.3,
+    "enclosure_solves": 15,
+    "n_constraints": 14,
+    "enclosure_seconds": 153.0,
+    "seconds_per_solve": 10.2,
+    "reach": 1.0,
+    "converged": true
+  },
+  {
+    "width": 24,
+    "relus": 48,
+    "mean_binaries": 40.0,
+    "train_seconds": 15.2,
+    "n_boxes": 36,
+    "eps_C": 0.8216227805407421,
+    "cert_queries": 15718,
+    "cert_seconds": 281.9,
+    "enclosure_solves": 13,
+    "n_constraints": 12,
+    "enclosure_seconds": 404.7,
+    "seconds_per_solve": 31.1,
+    "reach": 1.0,
+    "converged": true
+  },
+  {
+    "width": 48,
+    "relus": 96,
+    "mean_binaries": 79.5,
+    "train_seconds": 30.0,
+    "n_boxes": 36,
+    "eps_C": 0.3949,
+    "cert_queries": 22788,
+    "cert_seconds": 1276.0,
+    "aborted": true,
+    "outcome_60s": "aborted: HiGHS Status 13, time limit reached on one program",
+    "outcome_600s": "did not complete within 3900 s of wall-clock",
+    "milp_per_round": 32
+  }
+]

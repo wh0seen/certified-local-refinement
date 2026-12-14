@@ -1,0 +1,25 @@
+{
+  "system": "VanDerPol",
+  "n_L": 24,
+  "base_err": 0.7640999885156212,
+  "corr_err": 0.28523825141151704,
+  "reduction": 0.6267003589862171,
+  "converged": true,
+  "rounds": 13,
+  "n_constraints": 12,
+  "locality_residual": 0.0,
+  "reach_frac_in_R": 1.0,
+  "frozen_floor": 0.0,
+  "curvature_floor": 0.00015895328712367426,
+  "kappa": 5.999999997223429,
+  "pieces_r": 2,
+  "phi_B": 0.00015895328712367426,
+  "R_lo": [
+    -3.0,
+    -3.0
+  ],
+  "R_hi": [
+    -1.9500000000000002,
+    -1.9500000000000002
+  ]
+}

@@ -3,7 +3,7 @@
 Code, trained networks and result files for the AAAI-27 paper *Certified Local Refinement of Neural
 Abstractions* (El Houssine Bakhori, Sadek Belamfedel Alaoui, Yassine Kali, Adnane Saoud).
 
-Paper with the technical appendix: https://arxiv.org/abs/TODO
+Paper with the technical appendix: https://arxiv.org/abs/2612.25113
 
 A neural abstraction is a ReLU network with a certified bound on its approximation error. The domain
 is covered by boxes, each with its own certified bound. This code lowers the bound on a selected
